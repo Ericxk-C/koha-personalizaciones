@@ -1,0 +1,3 @@
+SELECT  i . location ,  i . barcode ,  i . itemcallnumber ,  b . title ,  count ( s . datetime )  AS  count  
+FROM  items  i  LEFT  JOIN  statistics  s  USING  ( itemnumber )  LEFT  JOIN  biblio  b  on  ( i . biblionumber = b . biblionumber )  
+WHERE  s . type = 'localuse'  AND  s . branch =<< Ingrese  la  sucursal >>   AND  i . barcode =<< Ingrese  el  código de barras  para  verificar  el uso interno  >> GROUP BY i . itemnumber 

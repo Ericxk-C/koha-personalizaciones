@@ -1,0 +1,45 @@
+<form method="get" action="/cgi-bin/koha/opac-search.pl">
+<div class="form-row align-items-center">
+<div class="col-sm-auto order-2 order-sm-2"><select name="idx" id="masthead_search" class="form-control">
+<option value="">Todos los campos</option>
+<option value="ti">T&iacute;tulo</option>
+<option value="au">Autor</option>
+<option value="su">Tema</option>
+<option value="nb">ISBN</option>
+<option value="ns">ISSN</option>
+<option value="se">Series</option>
+<option value="callnum">Signatura topogr&aacute;fica</option>
+</select></div>
+<div class="col order-4 order-sm-3"><input type="text" class="transl1 form-control" id="translControl1" name="q" value="" /> <span id="translControl"></span></div>
+<div class="col-sm-auto order-3"><select name="limit" id="limitfiler" class="form-control">
+<option value="">Tipo de &iacute;tem</option>
+<option value="mc-itype:LIB">Libros</option>
+<option value="mc-itype:ORE">Obras de referencia</option>
+<option value="mc-itype:OLI">Obras literarias</option>
+<option value="mc-itype:REV">Revistas</option>
+<option value="mc-itype:ANA">Art&iacute;culos</option>
+<option value="mc-itype:MUL">Multimedia</option>
+<option value="mc-itype:TES">Tesis</option>
+<option value="mc-itype:INS">Instrumentos psicol&oacute;gicos</option>
+<option value="mc-itype:PLA">Planos</option>
+<option value="mc-itype:PAR">Partituras</option>
+<option value="mc-itype:PRO">Proyectos de investigaci&oacute;n</option>
+</select></div>
+<div class="col-sm col-md-3 col-lg-2 order-5 order-sm-4"><select name="limit" id="select_library" class="form-control">
+<option value="">Todas las bibliotecas</option>
+<option value="branch:01">Biblioteca Central</option>
+<option value="branch:02">Biblioteca de Ciencias de la Comunicaci&oacute;n, Turismo y Psicolog&iacute;a</option>
+<option value="branch:03">Biblioteca de Derecho</option>
+<option value="branch:04">Biblioteca de Ingenier&iacute;a y Arquitectura</option>
+<option value="branch:05">Biblioteca de Medicina Humana</option>
+<option value="branch:06">Biblioteca de Obstetricia y Enfermer&iacute;a</option>
+<option value="branch:12">Filial Norte</option>
+<option value="branch:17">Filial Sur</option>
+<option value="branch:13">Instituto de Gobierno y Gesti&oacute;n P&uacute;blica</option>
+<option value="branch:16">Instituto del Arte</option>
+<option value="branch:10">Posgrado de Derecho</option>
+<option value="branch:09">Villa Deportiva</option>
+</select></div>
+<div class="order-6 col-sm-auto"><button aria-label="Buscar" class="btn btn-primary" id="searchsubmit" title="Buscar" type="submit"> <i class="fa fa-search" aria-hidden="true"></i> </button></div>
+</div>
+</form>
