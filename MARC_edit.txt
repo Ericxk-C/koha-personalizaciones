@@ -1,0 +1,7 @@
+Usor importantes del Marc edit 
+En la ventana principal de MarcEdit, ve a Tools $\rightarrow$ MARC Processing Tools $\rightarrow$ Merge Records.
+Source File: Selecciona tu Archivo MARC Original (el archivo grande que quieres modificar).
+Merge File: Selecciona el archivo NUEVOS_556.mrc (el que solo tiene el 001 y el 556).
+Save File: Nómbralo FINAL_CON_556.mrc.
+Record Identifier: Asegúrate de que diga 001.(O el que uses)
+
